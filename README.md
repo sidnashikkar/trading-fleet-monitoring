@@ -1,2 +1,2 @@
-# portfolio-visualizer
-Python based Visualizer with AI news summary of international geopolitical news that may affect postions. 
+# fleet-monitoring
+AWS cloudformation stack to build and deploy trading fleet, python based tooling to monitor trading fleet performance
